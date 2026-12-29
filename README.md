@@ -10,7 +10,6 @@ Software Analyst in fintech. I build ML and LLM projects in Python and contribut
 - Added pairwise causal discovery on the `Tübingen` dataset ([#2627](https://github.com/pgmpy/pgmpy/pull/2627))
 - Built the dataset loader and updated the Dataset API ([#2347](https://github.com/pgmpy/pgmpy/pull/2347), [#2515](https://github.com/pgmpy/pgmpy/pull/2515))
 - Built the example model loader ([#2571](https://github.com/pgmpy/pgmpy/pull/2571))
-- Fixed `DiscreteBayesianNetwork.copy()` losing variable roles ([#3410](https://github.com/pgmpy/pgmpy/pull/3410))
 - In progress: time-series `CoreGraph` ([#3667](https://github.com/pgmpy/pgmpy/pull/3667), [proposal #21](https://github.com/pgmpy/enhancement_proposals/pull/21))
 
 #### [pgmpy/example_datasets](https://github.com/pgmpy/example_datasets)
