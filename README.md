@@ -4,7 +4,7 @@ Software Analyst in fintech. I build ML and LLM projects in Python and contribut
 
 ### Open-Source Contributions
 
-#### [pgmpy/pgmpy](https://github.com/pgmpy/pgmpy) (top-13 contributor to [v1.1.0](https://github.com/pgmpy/pgmpy/discussions/3270))
+#### [pgmpy/pgmpy](https://github.com/pgmpy/pgmpy) 
 
 - Implemented the `SortnRegress` causal discovery algorithm ([#3393](https://github.com/pgmpy/pgmpy/pull/3393))
 - Added pairwise causal discovery on the `Tübingen` dataset ([#2627](https://github.com/pgmpy/pgmpy/pull/2627))
