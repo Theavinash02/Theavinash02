@@ -2,7 +2,7 @@
 
 Software Analyst in fintech. I build ML and LLM projects in Python and contribute to pgmpy, an open-source library for causal inference.
 
-### 💻 Open-Source Contributions
+### Open-Source Contributions
 
 #### [pgmpy/pgmpy](https://github.com/pgmpy/pgmpy) (top-13 contributor to [v1.1.0](https://github.com/pgmpy/pgmpy/discussions/3270))
 
@@ -18,16 +18,16 @@ Software Analyst in fintech. I build ML and LLM projects in Python and contribut
 - Added `dagitty` graph files for all 108 Tübingen pairs ([#11](https://github.com/pgmpy/example_datasets/pull/11))
 - Updated the `Tübingen` datasets ([#6](https://github.com/pgmpy/example_datasets/pull/6))
 
-### 🎤 Talks
+### Talks
 
 - Co-led the pgmpy workshop "Asking 'What If?': Hands-on Causal Analysis with pgmpy" at SciPy India 2026, IIT Madras
 
-### 🚀 Projects
+### Projects
 
 - [StockSense](https://github.com/Theavinash02/stock-sense): LLM agent that flags retail stock-outs and suggests orders
 - [Turbosense](https://github.com/Theavinash02/Turbosense): predicts remaining useful life of jet engines ([live demo](https://huggingface.co/spaces/theavinash02/turbosense))
 
-### 📫 Contact
+### Contact
 
 - [avinash.pandurangan13@gmail.com](mailto:avinash.pandurangan13@gmail.com)
 - [linkedin.com/in/theavinash02](https://www.linkedin.com/in/theavinash02/)
