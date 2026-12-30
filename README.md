@@ -65,7 +65,7 @@
 - Co-led the pgmpy workshop "Asking 'What If?': Hands-on Causal Analysis with pgmpy" at SciPy India 2026, IIT Madras
 
 <p align="center">
-  <img src="./assets/divider-grass.gif" width="100%" alt="" />
+  <img src="./assets/divider-grass-2.gif" width="100%" alt="" />
 </p>
 
 ## <img src="./assets/icon-pickaxe.png" width="28" alt="" /> Tech Stack
