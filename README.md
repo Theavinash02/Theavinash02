@@ -14,16 +14,16 @@
 </p>
 
 <p align="center">
-  <img alt="Profile visitor counter" src="https://komarev.com/ghpvc/?username=Theavinash02&style=for-the-badge&color=2f81f7&label=You+are+visitor" />
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Theavinash02&style=for-the-badge&color=2f81f7&label=Profile+views" />
 </p>
 
-## A Little More About Me
+## What I Do
 
 - Software Analyst in fintech
 - I build ML and LLM projects in Python
 - I contribute to [pgmpy](https://github.com/pgmpy/pgmpy), an open-source library for causal inference
-- Currently working on a time-series `CoreGraph` for pgmpy ([#3667](https://github.com/pgmpy/pgmpy/pull/3667), [proposal #21](https://github.com/pgmpy/enhancement_proposals/pull/21))
-- Reach me at [avinash.pandurangan13@gmail.com](mailto:avinash.pandurangan13@gmail.com)
+- In progress: a time-series `CoreGraph` for pgmpy ([#3667](https://github.com/pgmpy/pgmpy/pull/3667), [proposal #21](https://github.com/pgmpy/enhancement_proposals/pull/21))
+- Get in touch: [avinash.pandurangan13@gmail.com](mailto:avinash.pandurangan13@gmail.com)
 
 ## Open-Source Contributions
 
@@ -50,7 +50,7 @@
 
 - Co-led the pgmpy workshop "Asking 'What If?': Hands-on Causal Analysis with pgmpy" at SciPy India 2026, IIT Madras
 
-## Tools
+## Tech Stack
 
 **Machine learning and data**
 
@@ -81,7 +81,7 @@
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 </p>
 
-## GitHub Stats
+## GitHub at a Glance
 
 <p align="center">
   <a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=103890061">
