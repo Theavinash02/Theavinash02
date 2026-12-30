@@ -84,10 +84,12 @@
 ## GitHub at a Glance
 
 <p align="center">
-  <a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=103890061">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=103890061&image_size=auto&color_scheme=dark" />
-      <img alt="GitHub dashboard stats for Theavinash02" width="771" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=103890061&image_size=auto&color_scheme=light" />
-    </picture>
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Theavinash02&show_icons=true&hide_rank=true&include_all_commits=true&hide_border=true&theme=dark_github" />
+    <img alt="GitHub stats for Theavinash02" height="180" src="https://github-stats-extended.vercel.app/api?username=Theavinash02&show_icons=true&hide_rank=true&include_all_commits=true&hide_border=true&theme=light_github" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Theavinash02&layout=compact&langs_count=6&hide_border=true&theme=dark_github" />
+    <img alt="Most used languages for Theavinash02" height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Theavinash02&layout=compact&langs_count=6&hide_border=true&theme=light_github" />
+  </picture>
 </p>
