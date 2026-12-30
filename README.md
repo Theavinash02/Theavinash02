@@ -27,13 +27,13 @@
 
 <img align="right" src="./assets/cat.gif" width="204" alt="A pixel-art cat asleep on a shelf" />
 
-- 💼 Software Analyst in fintech
-- 🐍 I build ML and LLM projects in Python
-- 🌱 I contribute to [pgmpy](https://github.com/pgmpy/pgmpy), an open-source library for causal inference
-- 🔭 In progress: a time-series `CoreGraph` for pgmpy ([#3667](https://github.com/pgmpy/pgmpy/pull/3667), [proposal #21](https://github.com/pgmpy/enhancement_proposals/pull/21))
-- 🎓 I studied Information Technology (B.Tech) at Anna University
-- 🎮 I love games. You can plant a flower in this valley on [my website](https://theavinash02.github.io/)
-- 📫 Get in touch: [avinash.pandurangan13@gmail.com](mailto:avinash.pandurangan13@gmail.com)
+- Software Analyst in fintech
+- I build ML and LLM projects in Python
+- I contribute to [pgmpy](https://github.com/pgmpy/pgmpy), an open-source library for causal inference
+- In progress: a time-series `CoreGraph` for pgmpy ([#3667](https://github.com/pgmpy/pgmpy/pull/3667), [proposal #21](https://github.com/pgmpy/enhancement_proposals/pull/21))
+- I studied Information Technology (B.Tech) at Anna University
+- I love games. You can plant a flower in this valley on [my website](https://theavinash02.github.io/)
+- Get in touch: [avinash.pandurangan13@gmail.com](mailto:avinash.pandurangan13@gmail.com)
 
 <p align="center">
   <img src="./assets/divider-grass.png" width="100%" alt="" />
