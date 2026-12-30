@@ -36,7 +36,7 @@
 - Get in touch: [avinash.pandurangan13@gmail.com](mailto:avinash.pandurangan13@gmail.com)
 
 <p align="center">
-  <img src="./assets/divider-grass.png" width="100%" alt="" />
+  <img src="./assets/divider-grass.gif" width="100%" alt="" />
 </p>
 
 ## <img src="./assets/icon-sprout.png" width="28" alt="" /> Open-Source Contributions
@@ -65,7 +65,7 @@
 - Co-led the pgmpy workshop "Asking 'What If?': Hands-on Causal Analysis with pgmpy" at SciPy India 2026, IIT Madras
 
 <p align="center">
-  <img src="./assets/divider-grass.png" width="100%" alt="" />
+  <img src="./assets/divider-grass.gif" width="100%" alt="" />
 </p>
 
 ## <img src="./assets/icon-pickaxe.png" width="28" alt="" /> Tech Stack
@@ -113,6 +113,6 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hills-dark.png" />
-  <img src="./assets/hills-light.png" width="100%" alt="" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hills-dark.gif" />
+  <img src="./assets/hills-light.gif" width="100%" alt="" />
 </picture>
