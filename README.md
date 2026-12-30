@@ -1,4 +1,6 @@
-<h1 align="center">Hi, I'm Avinash</h1>
+<p align="center">
+  <img src="./header.svg" width="100%" alt="Hi, I'm Avinash. Machine learning, LLM agents, causal inference." />
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=520&lines=Software+Analyst+in+fintech;Building+ML+and+LLM+projects+in+Python;Contributing+to+pgmpy+%28causal+inference%29" alt="Software Analyst in fintech, building ML and LLM projects in Python, contributing to pgmpy" />
@@ -8,9 +10,14 @@
   <a href="https://www.linkedin.com/in/theavinash02/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
   <a href="mailto:avinash.pandurangan13@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://huggingface.co/theavinash02"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /></a>
+  <a href="https://github.com/sponsors/Theavinash02"><img alt="Sponsor Avinash" src="https://img.shields.io/badge/Sponsor-DB61A2?style=for-the-badge&logo=githubsponsors&logoColor=white" /></a>
 </p>
 
-## About Me
+<p align="center">
+  <img alt="Profile visitor counter" src="https://komarev.com/ghpvc/?username=Theavinash02&style=for-the-badge&color=2f81f7&label=You+are+visitor" />
+</p>
+
+## A Little More About Me
 
 - Software Analyst in fintech
 - I build ML and LLM projects in Python
