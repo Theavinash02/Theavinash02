@@ -1,15 +1,11 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/valley-night.gif" />
-    <img src="./assets/valley-day.gif" width="100%" alt="A moving pixel-art valley with mountains, a cottage, and someone fishing from a dock with their cat" />
-  </picture>
+  <img src="./assets/valley-day.gif#gh-light-mode-only" width="100%" alt="A moving pixel-art valley with mountains, a cottage, and someone fishing from a dock with their cat" />
+  <img src="./assets/valley-night.gif#gh-dark-mode-only" width="100%" alt="A moving pixel-art valley with mountains, a cottage, and someone fishing from a dock with their cat" />
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Jersey+15&size=28&pause=1000&color=8FD3C8&center=true&vCenter=true&width=520&lines=Hi%2C+I%27m+Avinash+%3A%29;Machine+learning%2C+LLM+agents%2C+causal+inference;Software+Analyst+in+fintech;Building+ML+and+LLM+projects+in+Python;Contributing+to+pgmpy+%28causal+inference%29" />
-    <img src="https://readme-typing-svg.demolab.com?font=Jersey+15&size=28&pause=1000&color=1F7488&center=true&vCenter=true&width=520&lines=Hi%2C+I%27m+Avinash+%3A%29;Machine+learning%2C+LLM+agents%2C+causal+inference;Software+Analyst+in+fintech;Building+ML+and+LLM+projects+in+Python;Contributing+to+pgmpy+%28causal+inference%29" alt="Hi, I'm Avinash. Machine learning, LLM agents, causal inference. Software Analyst in fintech, building ML and LLM projects in Python, contributing to pgmpy" />
-  </picture>
+  <img src="https://readme-typing-svg.demolab.com?font=Jersey+15&size=28&pause=1000&color=1F7488&center=true&vCenter=true&width=520&lines=Hi%2C+I%27m+Avinash+%3A%29;Machine+learning%2C+LLM+agents%2C+causal+inference;Software+Analyst+in+fintech;Building+ML+and+LLM+projects+in+Python;Contributing+to+pgmpy+%28causal+inference%29#gh-light-mode-only" alt="Hi, I'm Avinash. Machine learning, LLM agents, causal inference. Software Analyst in fintech, building ML and LLM projects in Python, contributing to pgmpy" />
+  <img src="https://readme-typing-svg.demolab.com?font=Jersey+15&size=28&pause=1000&color=8FD3C8&center=true&vCenter=true&width=520&lines=Hi%2C+I%27m+Avinash+%3A%29;Machine+learning%2C+LLM+agents%2C+causal+inference;Software+Analyst+in+fintech;Building+ML+and+LLM+projects+in+Python;Contributing+to+pgmpy+%28causal+inference%29#gh-dark-mode-only" alt="Hi, I'm Avinash. Machine learning, LLM agents, causal inference. Software Analyst in fintech, building ML and LLM projects in Python, contributing to pgmpy" />
 </p>
 
 <p align="center">
@@ -102,17 +98,11 @@
 ## <img src="./assets/icon-moon.png" width="28" alt="" /> GitHub at a Glance
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Theavinash02&show_icons=true&hide_rank=true&include_all_commits=true&hide_border=true&bg_color=12172e&title_color=8fd3c8&text_color=dbe0f2&icon_color=8fd3c8" />
-    <img alt="GitHub stats for Theavinash02" height="180" src="https://github-stats-extended.vercel.app/api?username=Theavinash02&show_icons=true&hide_rank=true&include_all_commits=true&hide_border=true&bg_color=fbfdf8&title_color=1f7488&text_color=26343a&icon_color=1f7488" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Theavinash02&layout=compact&langs_count=6&hide_border=true&bg_color=12172e&title_color=8fd3c8&text_color=dbe0f2&icon_color=8fd3c8" />
-    <img alt="Most used languages for Theavinash02" height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Theavinash02&layout=compact&langs_count=6&hide_border=true&bg_color=fbfdf8&title_color=1f7488&text_color=26343a&icon_color=1f7488" />
-  </picture>
+  <img alt="GitHub stats for Theavinash02" height="180" src="https://github-stats-extended.vercel.app/api?username=Theavinash02&show_icons=true&hide_rank=true&include_all_commits=true&hide_border=true&bg_color=fbfdf8&title_color=1f7488&text_color=26343a&icon_color=1f7488#gh-light-mode-only" />
+  <img alt="GitHub stats for Theavinash02" height="180" src="https://github-stats-extended.vercel.app/api?username=Theavinash02&show_icons=true&hide_rank=true&include_all_commits=true&hide_border=true&bg_color=12172e&title_color=8fd3c8&text_color=dbe0f2&icon_color=8fd3c8#gh-dark-mode-only" />
+  <img alt="Most used languages for Theavinash02" height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Theavinash02&layout=compact&langs_count=6&hide_border=true&bg_color=fbfdf8&title_color=1f7488&text_color=26343a&icon_color=1f7488#gh-light-mode-only" />
+  <img alt="Most used languages for Theavinash02" height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Theavinash02&layout=compact&langs_count=6&hide_border=true&bg_color=12172e&title_color=8fd3c8&text_color=dbe0f2&icon_color=8fd3c8#gh-dark-mode-only" />
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hills-dark.gif" />
-  <img src="./assets/hills-light.gif" width="100%" alt="" />
-</picture>
+<img src="./assets/hills-light.gif#gh-light-mode-only" width="100%" alt="" />
+<img src="./assets/hills-dark.gif#gh-dark-mode-only" width="100%" alt="" />
