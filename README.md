@@ -1,14 +1,14 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./header-dark.png" />
-    <img src="./header-light.png" width="100%" alt="Hi, I'm Avinash. Machine learning, LLM agents, causal inference." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/valley-night.gif" />
+    <img src="./assets/valley-day.gif" width="100%" alt="A moving pixel-art valley with mountains, a cottage, and someone fishing from a dock with their cat" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Jersey+15&size=28&pause=1000&color=8FD3C8&center=true&vCenter=true&width=520&lines=Software+Analyst+in+fintech;Building+ML+and+LLM+projects+in+Python;Contributing+to+pgmpy+%28causal+inference%29" />
-    <img src="https://readme-typing-svg.demolab.com?font=Jersey+15&size=28&pause=1000&color=1F7488&center=true&vCenter=true&width=520&lines=Software+Analyst+in+fintech;Building+ML+and+LLM+projects+in+Python;Contributing+to+pgmpy+%28causal+inference%29" alt="Software Analyst in fintech, building ML and LLM projects in Python, contributing to pgmpy" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Jersey+15&size=28&pause=1000&color=8FD3C8&center=true&vCenter=true&width=520&lines=Hi%2C+I%27m+Avinash+%3A%29;Machine+learning%2C+LLM+agents%2C+causal+inference;Software+Analyst+in+fintech;Building+ML+and+LLM+projects+in+Python;Contributing+to+pgmpy+%28causal+inference%29" />
+    <img src="https://readme-typing-svg.demolab.com?font=Jersey+15&size=28&pause=1000&color=1F7488&center=true&vCenter=true&width=520&lines=Hi%2C+I%27m+Avinash+%3A%29;Machine+learning%2C+LLM+agents%2C+causal+inference;Software+Analyst+in+fintech;Building+ML+and+LLM+projects+in+Python;Contributing+to+pgmpy+%28causal+inference%29" alt="Hi, I'm Avinash. Machine learning, LLM agents, causal inference. Software Analyst in fintech, building ML and LLM projects in Python, contributing to pgmpy" />
   </picture>
 </p>
 
@@ -23,15 +23,23 @@
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Theavinash02&style=for-the-badge&color=1f7488&label=Profile+views" />
 </p>
 
-## What I Do
+## <img src="./assets/icon-house.png" width="28" alt="" /> A little more about me
 
-- Software Analyst in fintech
-- I build ML and LLM projects in Python
-- I contribute to [pgmpy](https://github.com/pgmpy/pgmpy), an open-source library for causal inference
-- In progress: a time-series `CoreGraph` for pgmpy ([#3667](https://github.com/pgmpy/pgmpy/pull/3667), [proposal #21](https://github.com/pgmpy/enhancement_proposals/pull/21))
-- Get in touch: [avinash.pandurangan13@gmail.com](mailto:avinash.pandurangan13@gmail.com)
+<img align="right" src="./assets/cat.gif" width="204" alt="A pixel-art cat asleep on a shelf" />
 
-## Open-Source Contributions
+- 💼 Software Analyst in fintech
+- 🐍 I build ML and LLM projects in Python
+- 🌱 I contribute to [pgmpy](https://github.com/pgmpy/pgmpy), an open-source library for causal inference
+- 🔭 In progress: a time-series `CoreGraph` for pgmpy ([#3667](https://github.com/pgmpy/pgmpy/pull/3667), [proposal #21](https://github.com/pgmpy/enhancement_proposals/pull/21))
+- 🎓 I studied Information Technology (B.Tech) at Anna University
+- 🎮 I love games. You can plant a flower in this valley on [my website](https://theavinash02.github.io/)
+- 📫 Get in touch: [avinash.pandurangan13@gmail.com](mailto:avinash.pandurangan13@gmail.com)
+
+<p align="center">
+  <img src="./assets/divider-grass.png" width="100%" alt="" />
+</p>
+
+## <img src="./assets/icon-sprout.png" width="28" alt="" /> Open-Source Contributions
 
 #### [pgmpy/pgmpy](https://github.com/pgmpy/pgmpy)
 
@@ -45,18 +53,22 @@
 - Added `dagitty` graph files for all 108 Tübingen pairs ([#11](https://github.com/pgmpy/example_datasets/pull/11))
 - Updated the `Tübingen` datasets ([#6](https://github.com/pgmpy/example_datasets/pull/6))
 
-## Projects
+## <img src="./assets/icon-chest.png" width="28" alt="" /> Projects
 
 | Project | What it does | Built with |
 | --- | --- | --- |
 | [StockSense](https://github.com/Theavinash02/stock-sense) | LLM agent that flags retail stock-outs and suggests orders | LangGraph, Gemini, LightGBM, FastAPI, Streamlit |
 | [Turbosense](https://github.com/Theavinash02/Turbosense) ([live demo](https://huggingface.co/spaces/theavinash02/turbosense)) | Predicts remaining useful life of jet engines | PyTorch, LightGBM, FastAPI, Gradio |
 
-## Talks
+## <img src="./assets/icon-speech.png" width="28" alt="" /> Talks
 
 - Co-led the pgmpy workshop "Asking 'What If?': Hands-on Causal Analysis with pgmpy" at SciPy India 2026, IIT Madras
 
-## Tech Stack
+<p align="center">
+  <img src="./assets/divider-grass.png" width="100%" alt="" />
+</p>
+
+## <img src="./assets/icon-pickaxe.png" width="28" alt="" /> Tech Stack
 
 **Machine learning and data**
 
@@ -87,7 +99,7 @@
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-3f7f73?style=for-the-badge&logo=githubactions&logoColor=white" />
 </p>
 
-## GitHub at a Glance
+## <img src="./assets/icon-moon.png" width="28" alt="" /> GitHub at a Glance
 
 <p align="center">
   <picture>
@@ -99,3 +111,8 @@
     <img alt="Most used languages for Theavinash02" height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Theavinash02&layout=compact&langs_count=6&hide_border=true&bg_color=fbfdf8&title_color=1f7488&text_color=26343a&icon_color=1f7488" />
   </picture>
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hills-dark.png" />
+  <img src="./assets/hills-light.png" width="100%" alt="" />
+</picture>
