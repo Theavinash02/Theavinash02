@@ -29,6 +29,7 @@
 - In progress: a time-series `CoreGraph` for pgmpy ([#3667](https://github.com/pgmpy/pgmpy/pull/3667), [proposal #21](https://github.com/pgmpy/enhancement_proposals/pull/21))
 - B.Tech in Information Technology from Anna University
 - Big fan of games. You can plant a flower in this valley on [my website](https://theavinash02.github.io/)
+- Website: [theavinash02.github.io](https://theavinash02.github.io/)
 - Get in touch: [avinash.pandurangan13@gmail.com](mailto:avinash.pandurangan13@gmail.com)
 
 <p align="center">
