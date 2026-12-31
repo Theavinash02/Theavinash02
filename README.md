@@ -30,7 +30,7 @@
 - B.Tech in Information Technology from Anna University
 - Big fan of games. You can plant a flower in this valley on [my website](https://theavinash02.github.io/)
 - Website: [theavinash02.github.io](https://theavinash02.github.io/)
-- Get in touch: [avinash.pandurangan13@gmail.com](mailto:avinash.pandurangan13@gmail.com)
+- Quick way to contact me: [avinash.pandurangan13@gmail.com](mailto:avinash.pandurangan13@gmail.com)
 
 <p align="center">
   <img src="./assets/divider-grass.gif" width="100%" alt="" />
